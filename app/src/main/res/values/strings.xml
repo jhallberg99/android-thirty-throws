@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">ThirtyThrows</string>
+    <string name="dice_description">Image for a die</string>
+    <string name="throw_button">Throw</string>
+    <string name="combine_button">Combine</string>
+    <string name="done_button">Done</string>
+    <string-array name="score_options">
+        <item>Select option</item>
+        <item>LOW</item>
+        <item>FOUR</item>
+        <item>FIVE</item>
+        <item>SIX</item>
+        <item>SEVEN</item>
+        <item>EIGHT</item>
+        <item>NINE</item>
+        <item>TEN</item>
+        <item>ELEVEN</item>
+        <item>TWELVE</item>
+    </string-array>
+    <string name="select_option_message">Choose a score option</string>
+    <string name="wrong_count_message">Wrong count</string>
+    <string name="current_score_message">Round %1$d: %2$d points</string>
+
+    <string name="result_title">Results of ThirtyThrows game</string>
+    <string name="total_score">Total score</string>
+    <string name="new_game">New Game</string>
+    <string name="category">Category</string>
+    <string name="score">Score</string>
+</resources>
